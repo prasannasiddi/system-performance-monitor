@@ -7,6 +7,14 @@
 A Python-based Windows system monitoring application that collects CPU, memory, disk and process information, stores historical metrics, and displays system performance through an interactive dashboard.
 
 
+## Live Demo
+
+- **Live Dashboard:** [System Performance Monitoring Dashboard](https://system-performance-monitor-ifzxzkvz4r4dbju7ywddg9.streamlit.app/)
+- **REST API:** [System Performance Monitoring API](https://system-performance-monitor-api.onrender.com)
+- **API Documentation:** [FastAPI Swagger UI](https://system-performance-monitor-api.onrender.com/docs)
+
+The deployed dashboard retrieves live system metrics from the hosted Render API. The hosted API monitors its Linux server, while running the monitoring application locally on Windows allows monitoring of the local system.
+
 
 \## Features
 
