@@ -1,7 +1,7 @@
 
 import psutil
+import os
 from datetime import datetime
-
 
 def collect_system_metrics():
     """Collect CPU, memory, disk and process information."""
@@ -13,7 +13,8 @@ def collect_system_metrics():
     memory = psutil.virtual_memory()
 
     # Disk usage information for C drive
-    disk = psutil.disk_usage("C:\\")
+    disk_path = "C:\\" if os.name == "nt" else "/"
+    disk = psutil.disk_usage(disk_path)
 
     # Number of currently running processes
     process_count = len(psutil.pids())
