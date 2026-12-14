@@ -9,3 +9,4 @@ streamlit-autorefresh==1.0.1
 # Testing
 pytest==9.2.0
 httpx2==2.18.1
+requests
